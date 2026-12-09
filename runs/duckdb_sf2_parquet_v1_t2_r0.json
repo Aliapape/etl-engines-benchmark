@@ -1,0 +1,27 @@
+{
+ "engine": "duckdb",
+ "sf": 2,
+ "fmt": "parquet",
+ "validate": true,
+ "threads": 2,
+ "rep": 0,
+ "id": "duckdb_sf2_parquet_v1_t2_r0",
+ "status": "ok",
+ "wall_s": 24.146826219000104,
+ "peak_GB": 5.266305024,
+ "peak_rss_GB": 5.217357824,
+ "times": {
+  "extract": 2.8039247719998457,
+  "transform": 13.888438064000184,
+  "load": 5.891317565999998,
+  "total": 22.583680402000027
+ },
+ "check": {
+  "rows_in": 12058285,
+  "duplicates": 60289,
+  "fact_rows": 11886092,
+  "revenue": 431858612903.24884,
+  "rejects": 111904,
+  "out_MB": 526.5901
+ }
+}

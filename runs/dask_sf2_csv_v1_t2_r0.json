@@ -1,0 +1,13 @@
+{
+ "engine": "dask",
+ "sf": 2,
+ "fmt": "csv",
+ "validate": true,
+ "threads": 2,
+ "rep": 0,
+ "id": "dask_sf2_csv_v1_t2_r0",
+ "status": "timeout",
+ "wall_s": 601.2781041839999,
+ "peak_GB": 5.801639936,
+ "peak_rss_GB": 5.81472256
+}

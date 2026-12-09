@@ -1,0 +1,27 @@
+{
+ "engine": "pandas",
+ "sf": 1,
+ "fmt": "csv",
+ "validate": true,
+ "threads": 2,
+ "rep": 1,
+ "id": "pandas_sf1_csv_v1_t2_r1",
+ "status": "ok",
+ "wall_s": 21.500870409999607,
+ "peak_GB": 5.82957056,
+ "peak_rss_GB": 5.617225728,
+ "times": {
+  "extract": 11.405323300999953,
+  "transform": 7.472486306000064,
+  "load": 2.0129839599999286,
+  "total": 20.890793566999946
+ },
+ "check": {
+  "rows_in": 6031183,
+  "duplicates": 29968,
+  "fact_rows": 5945265,
+  "revenue": 216067387535.395,
+  "rejects": 55950,
+  "out_MB": 286.736549
+ }
+}

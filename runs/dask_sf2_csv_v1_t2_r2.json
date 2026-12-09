@@ -1,0 +1,1 @@
+{"engine": "dask", "sf": 2, "fmt": "csv", "validate": true, "threads": 2, "rep": 2, "id": "dask_sf2_csv_v1_t2_r2", "status": "skipped", "reason": "repetition 0 ended in timeout", "wall_s": 0, "peak_GB": NaN}

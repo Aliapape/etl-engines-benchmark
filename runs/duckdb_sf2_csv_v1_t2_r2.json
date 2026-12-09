@@ -1,0 +1,27 @@
+{
+ "engine": "duckdb",
+ "sf": 2,
+ "fmt": "csv",
+ "validate": true,
+ "threads": 2,
+ "rep": 2,
+ "id": "duckdb_sf2_csv_v1_t2_r2",
+ "status": "ok",
+ "wall_s": 27.24072023699955,
+ "peak_GB": 5.2116848639999995,
+ "peak_rss_GB": 5.219852288,
+ "times": {
+  "extract": 5.743723262000458,
+  "transform": 13.743105603999538,
+  "load": 6.187461090000397,
+  "total": 25.674289956000393
+ },
+ "check": {
+  "rows_in": 12058285,
+  "duplicates": 60289,
+  "fact_rows": 11886092,
+  "revenue": 431858612903.304,
+  "rejects": 111904,
+  "out_MB": 526.736513
+ }
+}

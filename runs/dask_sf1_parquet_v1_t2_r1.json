@@ -1,0 +1,15 @@
+{
+ "engine": "dask",
+ "sf": 1,
+ "fmt": "parquet",
+ "validate": true,
+ "threads": 2,
+ "rep": 1,
+ "id": "dask_sf1_parquet_v1_t2_r1",
+ "status": "oom",
+ "wall_s": 95.53869626400001,
+ "peak_GB": 3.94868736,
+ "peak_rss_GB": 4.055441408,
+ "error": "idate, threads)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/claude/results/etl/etl_engines.py\", line 239, in run_dask\n    n_dup = n_in - int(li.shape[0].compute())\n                       ^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/.claude-science/cc/042486f3ed904967/compute.envs/gen/f67cbcb7424941690bcaaa4973597cd772d760c47412bd0f00f2642ee4777a1c/lib/python3.12/site-packages/dask/base.py\", line 392, in compute\n    (result,) = compute(self, traverse=False, **kwargs)\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/.claude-science/cc/042486f3ed904967/compute.envs/gen/f67cbcb7424941690bcaaa4973597cd772d760c47412bd0f00f2642ee4777a1c/lib/python3.12/site-packages/dask/base.py\", line 769, in compute\n    results = schedule(expr, keys, **kwargs)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/.claude-science/cc/042486f3ed904967/compute.envs/gen/f67cbcb7424941690bcaaa4973597cd772d760c47412bd0f00f2642ee4777a1c/lib/python3.12/site-packages/distributed/client.py\", line 2400, in _gather\n    raise exception.with_traceback(traceback)\ndistributed.scheduler.KilledWorker: Attempted to run task ('drop_duplicates-13423516bac6754d1b0e3602757a267c', 0) on 4 different workers, but all those workers died while running it. The last worker that attempt to run the task was tcp://127.0.0.1:44767. Inspecting worker logs is often a good next step to diagnose what went wrong. For more information see https://distributed.dask.org/en/stable/killed.html.\n",
+ "note": "Dask workers repeatedly exceeded their memory limit (KilledWorker)"
+}

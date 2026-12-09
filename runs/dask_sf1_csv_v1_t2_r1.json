@@ -1,0 +1,27 @@
+{
+ "engine": "dask",
+ "sf": 1,
+ "fmt": "csv",
+ "validate": true,
+ "threads": 2,
+ "rep": 1,
+ "id": "dask_sf1_csv_v1_t2_r1",
+ "status": "ok",
+ "wall_s": 35.50682358499989,
+ "peak_GB": 4.5073408,
+ "peak_rss_GB": 4.90070016,
+ "times": {
+  "extract": 3.0932845649999763,
+  "transform": 26.699202565999713,
+  "load": 3.1781307070000366,
+  "total": 32.970617837999725
+ },
+ "check": {
+  "rows_in": 6031183,
+  "duplicates": 29968,
+  "fact_rows": 5945265,
+  "revenue": 216067387535.39502,
+  "rejects": 55950,
+  "out_MB": 279.901998
+ }
+}

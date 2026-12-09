@@ -1,0 +1,27 @@
+{
+ "engine": "dask",
+ "sf": 1,
+ "fmt": "parquet",
+ "validate": true,
+ "threads": 1,
+ "rep": 2,
+ "id": "dask_sf1_parquet_v1_t1_r2",
+ "status": "ok",
+ "wall_s": 37.260479425000085,
+ "peak_GB": 4.020338688,
+ "peak_rss_GB": 4.387426304,
+ "times": {
+  "extract": 16.348981074999756,
+  "transform": 13.538820230000056,
+  "load": 5.500073118999353,
+  "total": 35.387874423999165
+ },
+ "check": {
+  "rows_in": 6031183,
+  "duplicates": 29968,
+  "fact_rows": 5945265,
+  "revenue": 216067387535.395,
+  "rejects": 55950,
+  "out_MB": 232.51471
+ }
+}

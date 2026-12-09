@@ -1,0 +1,1 @@
+{"engine": "dask", "sf": 2, "fmt": "parquet", "validate": false, "threads": 2, "rep": 2, "id": "dask_sf2_parquet_v0_t2_r2", "status": "skipped", "reason": "repetition 0 ended in error", "wall_s": 0, "peak_GB": NaN}
