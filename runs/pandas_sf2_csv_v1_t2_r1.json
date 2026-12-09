@@ -1,0 +1,14 @@
+{
+ "engine": "pandas",
+ "sf": 2,
+ "fmt": "csv",
+ "validate": true,
+ "threads": 2,
+ "rep": 1,
+ "id": "pandas_sf2_csv_v1_t2_r1",
+ "status": "oom",
+ "wall_s": 7.254015756000626,
+ "peak_GB": 5.79137536,
+ "peak_rss_GB": 6.424133632,
+ "error": ""
+}

@@ -1,0 +1,27 @@
+{
+ "engine": "polars",
+ "sf": 1,
+ "fmt": "parquet",
+ "validate": true,
+ "threads": 2,
+ "rep": 0,
+ "id": "polars_sf1_parquet_v1_t2_r0",
+ "status": "ok",
+ "wall_s": 4.58396188200004,
+ "peak_GB": 2.8452618240000005,
+ "peak_rss_GB": 3.797180416,
+ "times": {
+  "extract": 0.6256043869998393,
+  "transform": 2.4061454220000087,
+  "load": 1.1940735180000956,
+  "total": 4.225823326999944
+ },
+ "check": {
+  "rows_in": 6031183,
+  "duplicates": 29968,
+  "fact_rows": 5945265,
+  "revenue": 216067387535.39502,
+  "rejects": 55950,
+  "out_MB": 276.276146
+ }
+}

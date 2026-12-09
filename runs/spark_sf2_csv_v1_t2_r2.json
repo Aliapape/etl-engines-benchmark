@@ -1,0 +1,27 @@
+{
+ "engine": "spark",
+ "sf": 2,
+ "fmt": "csv",
+ "validate": true,
+ "threads": 2,
+ "rep": 2,
+ "id": "spark_sf2_csv_v1_t2_r2",
+ "status": "ok",
+ "wall_s": 218.38450073900003,
+ "peak_GB": 4.917567488,
+ "peak_rss_GB": 9.710522368,
+ "times": {
+  "extract": 71.39319281900043,
+  "transform": 123.65880514199944,
+  "load": 14.77975835000052,
+  "total": 209.8317563110004
+ },
+ "check": {
+  "rows_in": 12058285,
+  "duplicates": 60289,
+  "fact_rows": 11886092,
+  "revenue": 431858612903.2502,
+  "rejects": 111904,
+  "out_MB": 458.177105
+ }
+}

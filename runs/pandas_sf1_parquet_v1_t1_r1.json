@@ -1,0 +1,27 @@
+{
+ "engine": "pandas",
+ "sf": 1,
+ "fmt": "parquet",
+ "validate": true,
+ "threads": 1,
+ "rep": 1,
+ "id": "pandas_sf1_parquet_v1_t1_r1",
+ "status": "ok",
+ "wall_s": 13.30478548200017,
+ "peak_GB": 4.763672575999999,
+ "peak_rss_GB": 5.306458112,
+ "times": {
+  "extract": 2.4044784060001803,
+  "transform": 7.280628009999873,
+  "load": 3.1454388709998966,
+  "total": 12.83054528699995
+ },
+ "check": {
+  "rows_in": 6031183,
+  "duplicates": 29968,
+  "fact_rows": 5945265,
+  "revenue": 216067387535.395,
+  "rejects": 55950,
+  "out_MB": 286.67492
+ }
+}

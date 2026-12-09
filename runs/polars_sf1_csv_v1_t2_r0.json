@@ -1,0 +1,27 @@
+{
+ "engine": "polars",
+ "sf": 1,
+ "fmt": "csv",
+ "validate": true,
+ "threads": 2,
+ "rep": 0,
+ "id": "polars_sf1_csv_v1_t2_r0",
+ "status": "ok",
+ "wall_s": 5.871785560999797,
+ "peak_GB": 3.064262656,
+ "peak_rss_GB": 4.260626432,
+ "times": {
+  "extract": 1.6872369540001273,
+  "transform": 2.6849405630000547,
+  "load": 1.1696019430000888,
+  "total": 5.541779460000271
+ },
+ "check": {
+  "rows_in": 6031183,
+  "duplicates": 29968,
+  "fact_rows": 5945265,
+  "revenue": 216067387535.39496,
+  "rejects": 55950,
+  "out_MB": 276.713336
+ }
+}

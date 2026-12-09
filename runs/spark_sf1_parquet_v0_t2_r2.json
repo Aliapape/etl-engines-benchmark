@@ -1,0 +1,27 @@
+{
+ "engine": "spark",
+ "sf": 1,
+ "fmt": "parquet",
+ "validate": false,
+ "threads": 2,
+ "rep": 2,
+ "id": "spark_sf1_parquet_v0_t2_r2",
+ "status": "ok",
+ "wall_s": 54.420489222000015,
+ "peak_GB": 4.850753536,
+ "peak_rss_GB": 9.83302144,
+ "times": {
+  "extract": 21.431179479000093,
+  "transform": 17.680033749999893,
+  "load": 9.465811880000274,
+  "total": 48.57702510900026
+ },
+ "check": {
+  "rows_in": 6031183,
+  "duplicates": 0,
+  "fact_rows": 6019288,
+  "revenue": 218219879947.83157,
+  "rejects": 0,
+  "out_MB": 235.062214
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "engine": "polars",
+ "sf": 2,
+ "fmt": "parquet",
+ "validate": true,
+ "threads": 2,
+ "rep": 2,
+ "id": "polars_sf2_parquet_v1_t2_r2",
+ "status": "oom",
+ "wall_s": 4.4952379979995385,
+ "peak_GB": 6.251098112,
+ "peak_rss_GB": 6.416564224,
+ "error": ""
+}

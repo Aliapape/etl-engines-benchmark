@@ -1,0 +1,14 @@
+{
+ "engine": "pandas",
+ "sf": 2,
+ "fmt": "parquet",
+ "validate": true,
+ "threads": 2,
+ "rep": 1,
+ "id": "pandas_sf2_parquet_v1_t2_r1",
+ "status": "oom",
+ "wall_s": 13.104579380999894,
+ "peak_GB": 6.1855907839999995,
+ "peak_rss_GB": 6.415552512,
+ "error": ""
+}

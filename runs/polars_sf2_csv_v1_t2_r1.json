@@ -1,0 +1,14 @@
+{
+ "engine": "polars",
+ "sf": 2,
+ "fmt": "csv",
+ "validate": true,
+ "threads": 2,
+ "rep": 1,
+ "id": "polars_sf2_csv_v1_t2_r1",
+ "status": "oom",
+ "wall_s": 6.24280494300001,
+ "peak_GB": 6.44022272,
+ "peak_rss_GB": 6.425489408,
+ "error": ""
+}
